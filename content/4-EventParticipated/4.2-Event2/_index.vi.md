@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Báo cáo sự kiện: “AI/ML/GenAI on AWS”
+# Báo cáo sự kiện: “AWS Cloud Mastery Series #1 - AI/ML/GenAI on AWS”
 
 ### Mục tiêu sự kiện
 

@@ -100,6 +100,7 @@ Attending the **“AI-Driven Development Life Cycle”** event offered me valuab
 - The event reinforced the importance of adaptability, lifelong learning, and teamwork in an AI-augmented software development culture.  
 
 #### Some event photos
-*Add your event photos here*  
+![Event photo](/images/4-EventParticipated/event1-1.jpg)
+![Event photo](/images/4-EventParticipated/event1-2.jpg)
 
 > Overall, the event deepened my understanding of how AI can transform the entire software development lifecycle, inspired me to explore AI-native methodologies, and strengthened my ability to collaborate effectively in AI-enhanced environments.

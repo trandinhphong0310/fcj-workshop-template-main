@@ -7,7 +7,7 @@ pre: " <b> 4.2. </b> "
 ---
 
 
-# Summary Report: “AI/ML/GenAI on AWS”
+# Summary Report: “AWS Cloud Mastery Series #1 - AI/ML/GenAI on AWS”
 
 ### Event Objectives
 

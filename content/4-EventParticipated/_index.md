@@ -24,7 +24,7 @@ The workshop enhanced my technical understanding of agentic workflows and AI-pow
 ---
 
 ### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** AI/ML/GenAI on AWS  
+&emsp;**Event Name:** AWS Cloud Mastery Series #1 - AI/ML/GenAI on AWS  
 
 &emsp;**Date & Time:** 08:30, November 15, 2025  
 
@@ -50,3 +50,16 @@ The workshop enhanced my technical understanding of agentic workflows and AI-pow
 &emsp;**Content Description:** In-depth workshop on the 5 security pillars of AWS Well-Architected Framework: Identity & Access Management, Detection, Infrastructure Protection, Data Protection, and Incident Response.
 
 &emsp;**Value Gained:** Comprehensive understanding of cloud security architecture, mastery of modern IAM practices with zero-trust principles, skills to implement comprehensive monitoring and automated incident response.
+
+### [Event 4](4.4-Event4/)
+&emsp;**Event Name:** AWS Cloud Mastery Series #2 - DevOps on AWS
+
+&emsp;**Date & Time:** 08:30, November 17, 2025  
+
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City  
+
+&emsp;**Role:** Attendee  
+
+&emsp;**Content Description:** In-depth workshop on DevOps practices on AWS, covering DevOps mindset, key performance metrics (DORA, MTTR, deployment frequency), building CI/CD pipelines with CodeCommit, CodeBuild, CodeDeploy, and CodePipeline; infrastructure automation with CloudFormation and CDK; container deployment and management with ECR, ECS, EKS, and App Runner; monitoring and observability with CloudWatch and X-Ray; best practices for deployment, automated testing, incident management, and DevOps career roadmap.
+
+&emsp;**Value Gained:** Gained a solid understanding of modern DevOps workflows on AWS, mastered building and automating CI/CD pipelines, infrastructure and container deployment, comprehensive monitoring setup, and learned to apply DevOps best practices to real-world projects.

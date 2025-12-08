@@ -23,7 +23,7 @@ pre: " <b> 4. </b> "
 
 
 ### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** AI/ML/GenAI on AWS
+&emsp;**Tên sự kiện:** AWS Cloud Mastery Series #1 - AI/ML/GenAI on AWS
 
 &emsp;**Thời gian:** 08:30 ngày 15/11/2025
 
@@ -50,3 +50,16 @@ pre: " <b> 4. </b> "
 &emsp;**Mô tả nội dung:** Workshop chuyên sâu về 5 trụ cột bảo mật của AWS Well-Architected Framework: Identity & Access Management, Detection, Infrastructure Protection, Data Protection và Incident Response.
 
 &emsp;**Giá trị đạt được:** Hiểu biết toàn diện về cloud security architecture, thành thạo modern IAM practices với zero-trust principles, kỹ năng implement comprehensive monitoring và automated incident response. 
+
+### [Event 4](4.4-Event4/)
+&emsp;**Tên sự kiện:** AWS Cloud Mastery Series #2 - DevOps on AWS
+
+&emsp;**Thời gian:** 08:30, ngày 17/11/2025  
+
+&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Ben Nghe, Quận 1, thành phố Hồ Chí Minh  
+
+&emsp;**Vai trò trong sự kiện:** Người tham dự  
+
+&emsp;**Mô tả nội dung:** Chuyên đề chuyên sâu về DevOps trên AWS, bao gồm tư duy DevOps, các chỉ số hiệu suất (DORA, MTTR, tần suất triển khai), xây dựng pipeline CI/CD với CodeCommit, CodeBuild, CodeDeploy, CodePipeline; tự động hóa hạ tầng với CloudFormation và CDK; triển khai và quản lý container với ECR, ECS, EKS, App Runner; thiết lập giám sát, quan sát hệ thống với CloudWatch, X-Ray; thực tiễn triển khai, kiểm thử tự động, quản lý sự cố và lộ trình nghề nghiệp DevOps.
+
+&emsp;**Giá trị đạt được:** Nắm vững quy trình DevOps hiện đại trên AWS, thành thạo xây dựng và tự động hóa pipeline CI/CD, triển khai hạ tầng và container hóa, thiết lập giám sát toàn diện, áp dụng các thực tiễn tốt nhất về DevOps vào dự án thực tế. 

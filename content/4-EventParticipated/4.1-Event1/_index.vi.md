@@ -105,5 +105,7 @@ Tham dự sự kiện **“AI-Driven Development Life Cycle”** giúp tôi hi�
 - Sự kiện nhấn mạnh tầm quan trọng của thích nghi, học hỏi liên tục và teamwork trong môi trường phát triển phần mềm có AI hỗ trợ
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
+![Event photo](/images/4-EventParticipated/event1-1.jpg)
+![Event photo](/images/4-EventParticipated/event1-2.jpg)
+
 > Tổng thể, sự kiện giúp tôi hiểu sâu hơn về cách AI có thể thay đổi toàn bộ lifecycle phát triển phần mềm, truyền cảm hứng khám phá phương pháp AI-native và tăng khả năng phối hợp hiệu quả trong môi trường có AI.
